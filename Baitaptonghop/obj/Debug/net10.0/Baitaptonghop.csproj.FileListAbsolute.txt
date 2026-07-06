@@ -1,0 +1,14 @@
+C:\Users\PC\RiderProjects\Baitaptonghop\Baitaptonghop\bin\Debug\net10.0\Baitaptonghop.exe
+C:\Users\PC\RiderProjects\Baitaptonghop\Baitaptonghop\bin\Debug\net10.0\Baitaptonghop.deps.json
+C:\Users\PC\RiderProjects\Baitaptonghop\Baitaptonghop\bin\Debug\net10.0\Baitaptonghop.runtimeconfig.json
+C:\Users\PC\RiderProjects\Baitaptonghop\Baitaptonghop\bin\Debug\net10.0\Baitaptonghop.dll
+C:\Users\PC\RiderProjects\Baitaptonghop\Baitaptonghop\bin\Debug\net10.0\Baitaptonghop.pdb
+C:\Users\PC\RiderProjects\Baitaptonghop\Baitaptonghop\obj\Debug\net10.0\Baitaptonghop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\RiderProjects\Baitaptonghop\Baitaptonghop\obj\Debug\net10.0\Baitaptonghop.AssemblyInfoInputs.cache
+C:\Users\PC\RiderProjects\Baitaptonghop\Baitaptonghop\obj\Debug\net10.0\Baitaptonghop.AssemblyInfo.cs
+C:\Users\PC\RiderProjects\Baitaptonghop\Baitaptonghop\obj\Debug\net10.0\Baitaptonghop.csproj.CoreCompileInputs.cache
+C:\Users\PC\RiderProjects\Baitaptonghop\Baitaptonghop\obj\Debug\net10.0\Baitaptonghop.dll
+C:\Users\PC\RiderProjects\Baitaptonghop\Baitaptonghop\obj\Debug\net10.0\refint\Baitaptonghop.dll
+C:\Users\PC\RiderProjects\Baitaptonghop\Baitaptonghop\obj\Debug\net10.0\Baitaptonghop.pdb
+C:\Users\PC\RiderProjects\Baitaptonghop\Baitaptonghop\obj\Debug\net10.0\Baitaptonghop.genruntimeconfig.cache
+C:\Users\PC\RiderProjects\Baitaptonghop\Baitaptonghop\obj\Debug\net10.0\ref\Baitaptonghop.dll
